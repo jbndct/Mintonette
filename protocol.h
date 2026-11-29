@@ -8,7 +8,7 @@
 #define PORT 8080
 #define BUFFER_SIZE 1024
 #define MAX_TARGETS 4
-#define WIN_SCORE 10
+#define WIN_SCORE 3
 
 #define PLAYER1_ID 1
 #define PLAYER2_ID 2
